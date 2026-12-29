@@ -174,7 +174,7 @@ uid,priceRange
 |---|---|
 | Claude (Anthropic), asistente conversacional | Ayuda conceptual; código inicial y estructura base (*boilerplate*); revisión |
 
-**Flujo de trabajo.** Trabajé de forma iterativa: yo planteaba la siguiente pregunta o decisión, el asistente proponía una celda de código, yo la ejecutaba localmente, revisaba la salida y, a partir de ella, decidía el siguiente paso.
+**Flujo de trabajo.** Trabajé de forma iterativa.
 
 - **Desarrollo propio:**
   - Estructura del notebook y criterios iniciales: no usar `uid` como variable, no eliminar valores extremos y evaluar con métricas adecuadas a clases desbalanceadas.
