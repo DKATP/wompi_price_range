@@ -1,0 +1,39 @@
+{
+  "trained_at_utc": "2026-12-29T04:40:05+00:00",
+  "training_rows": 9990,
+  "features": [
+    "latitude",
+    "longitude",
+    "garageSpaces",
+    "yearBuilt",
+    "numOfPatioAndPorchFeatures",
+    "avgSchoolRating",
+    "MedianStudentsPerTeacher",
+    "numOfBathrooms",
+    "numOfBedrooms",
+    "lotSizeSqFt",
+    "city",
+    "homeType",
+    "hasSpa"
+  ],
+  "classes": [
+    "0-250000",
+    "250000-350000",
+    "350000-450000",
+    "450000-650000",
+    "650000+"
+  ],
+  "params": {
+    "learning_rate": 0.05,
+    "max_iter": 500,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 40,
+    "l2_regularization": 1.0
+  },
+  "cv_metrics": {
+    "f1_macro": 0.6319,
+    "balanced_accuracy": 0.6248,
+    "accuracy": 0.6274,
+    "within_one": 0.9468
+  }
+}

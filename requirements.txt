@@ -1,0 +1,9 @@
+# Núcleo del modelo: versiones exactas con las que se entrenó el artefacto en models/
+scikit-learn==1.7.2
+pandas==2.3.3
+numpy==2.3.5
+joblib==1.5.2
+
+# Solo para ejecutar el notebook
+matplotlib>=3.8
+jupyter>=1.0
